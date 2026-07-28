@@ -30,7 +30,7 @@ user_processing = {}
 user_stop_events = {} 
 
 # --- Proxy Reload State ---
-pending_reload = False
+pending_reload = True
 
 # --- DATABASE HELPERS (JSON) ---
 def load_db():
