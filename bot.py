@@ -16,7 +16,7 @@ from bins import bin_result, load_bin_data
 load_bin_data()
 
 # --- CONFIGURATION ---
-TOKEN = '8732633493:AAH9KqxUhUvbZ5Zo0qw5EcdOWhjFtpk0wq0'
+TOKEN = '8806136788:AAHlKCBxuReDCiUli0UNhN2p9jIpM2-WUss'
 bot = AsyncTeleBot(TOKEN, parse_mode="HTML")
 
 OWNER_ID = '8961568686'
