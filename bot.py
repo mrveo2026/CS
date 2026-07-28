@@ -19,9 +19,9 @@ load_bin_data()
 TOKEN = '8732633493:AAH9KqxUhUvbZ5Zo0qw5EcdOWhjFtpk0wq0'
 bot = AsyncTeleBot(TOKEN, parse_mode="HTML")
 
-OWNER_ID = '5831292144'
-OWNER_TAG = '@yaegyi_69'
-ADMIN_URL = 'https://t.me/yaegyi_69'
+OWNER_ID = '8961568686'
+OWNER_TAG = '@Mga_TOR'
+ADMIN_URL = 't.me/Mga_TOR'
 CONCURRENT_LIMIT = 4
 DB_FILE = "users_db.json"
 
